@@ -6,6 +6,34 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <title>Code & Tools - Dr. M. Mustafa Azeem</title>
   <link rel="stylesheet" href="style.css">
+
+<style>
+.tool-case-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+  margin:14px 0 28px;
+}
+.tool-case-card{
+  padding:18px 20px;
+  border:1px solid #d9def6;
+  border-left:5px solid #4338ca;
+  border-radius:9px;
+  background:#fff;
+  box-shadow:0 3px 10px rgba(0,0,0,.05);
+}
+.tool-case-card h3{
+  margin:0 0 9px;
+  color:#4338ca;
+}
+.tool-case-card p{
+  margin:7px 0;
+  line-height:1.55;
+}
+@media(max-width:900px){
+  .tool-case-grid{grid-template-columns:1fr;}
+}
+</style>
 </head>
 <body>
 <div class="container">
@@ -43,7 +71,7 @@
       <li><b>Atomistic &amp; multiscale simulation:</b>
         <ul>
           <li>LAMMPS (classical molecular dynamics)</li>
-          <li>Density Functional Theory (DFT – beginner level)</li>
+          <li>Density Functional Theory (DFT) — Quantum ESPRESSO, CASTEP; convergence and validation workflows</li>
           <li>CASTEP</li>
           <li>MEAMfit</li>
           <li>ReaxFF</li>
@@ -65,6 +93,54 @@
         <ul><li>PuTTY, WinSCP, MobaXterm</li><li>Open MPI</li><li>Linux-based cluster environments</li></ul>
       </li>
     </ul>
+
+    <h2 class="section-title">Selected LAMMPS Coding Cases</h2>
+    <div class="tool-case-grid">
+      <div class="tool-case-card">
+        <h3>Radiation Damage &amp; Displacement Cascades</h3>
+        <p>Development of LAMMPS workflows for primary knock-on atom (PKA) events, displacement cascades, defect production, recombination, and irradiation-induced microstructural evolution in metallic and ceramic systems.</p>
+        <p><b>Typical tasks:</b> simulation-cell preparation, equilibration, PKA assignment, variable-energy cascade runs, defect analysis, and trajectory post-processing.</p>
+      </div>
+
+      <div class="tool-case-card">
+        <h3>ODS Steels &amp; Defect–Oxide Interactions</h3>
+        <p>Atomistic modeling of oxide-dispersion-strengthened steels, including Y<sub>2</sub>O<sub>3</sub>/Fe interactions, defect sink behavior, dislocation–oxide interactions, and irradiation response.</p>
+        <p><b>Typical tasks:</b> interface construction, defect insertion, loading protocols, stress analysis, and OVITO-based defect visualization.</p>
+      </div>
+
+      <div class="tool-case-card">
+        <h3>Interfaces, Mechanical Loading &amp; High-Temperature Response</h3>
+        <p>LAMMPS simulations of heterogeneous interfaces and structural materials under tensile loading, thermal exposure, and irradiation, including 800H/Ni and related multicomponent systems.</p>
+        <p><b>Typical tasks:</b> NPT/NVT equilibration, deformation scripts, stress–strain extraction, void/defect introduction, and temperature-dependent response.</p>
+      </div>
+
+      <div class="tool-case-card">
+        <h3>SiC / PyC / SiC &amp; Interfacial Debonding</h3>
+        <p>Molecular-dynamics workflows for multilayer ceramic interfaces, interfacial separation, displacement damage, and PKA simulations in SiC-based systems.</p>
+        <p><b>Typical tasks:</b> layered structure generation, interface-gap control, debonding studies, PKA setup, and trajectory analysis.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Selected DFT Case Studies</h2>
+    <div class="tool-case-grid">
+      <div class="tool-case-card">
+        <h3>Quantum ESPRESSO: Silicon Benchmark &amp; Validation</h3>
+        <p>Plane-wave DFT workflow for silicon including self-consistent-field calculations, lattice-parameter scanning, k-point convergence, plane-wave cutoff convergence, and equation-of-state fitting.</p>
+        <p><b>Validation outputs:</b> equilibrium lattice parameter, total energy, and bulk modulus compared with experimental and published PBE reference values.</p>
+      </div>
+
+      <div class="tool-case-card">
+        <h3>Quantum ESPRESSO: BCC Iron Convergence</h3>
+        <p>Spin-polarized DFT calculations for body-centered-cubic iron with systematic plane-wave cutoff testing and monitoring of total energy, convergence behavior, and magnetic moment.</p>
+        <p><b>Typical tasks:</b> pseudopotential setup, cutoff studies, k-point testing, SCF convergence, and magnetic-property checks.</p>
+      </div>
+
+      <div class="tool-case-card">
+        <h3>Electronic-Structure Workflow Development</h3>
+        <p>Practical setup of DFT input files and convergence studies using Quantum ESPRESSO, with complementary experience using CASTEP and exposure to VASP-style workflows.</p>
+        <p><b>Core concepts:</b> pseudopotentials, plane-wave basis sets, Brillouin-zone sampling, structural optimization, total-energy comparison, and property validation.</p>
+      </div>
+    </div>
 
     <h2 class="section-title">Data Analysis &amp; Programming Tools</h2>
     <ul>
